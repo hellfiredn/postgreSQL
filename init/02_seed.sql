@@ -1,0 +1,3 @@
+-- Example seed data file; safe to delete.
+-- CREATE TABLE example (id uuid DEFAULT uuid_generate_v4() PRIMARY KEY, name text NOT NULL);
+-- INSERT INTO example (name) VALUES ('hello'), ('world');
